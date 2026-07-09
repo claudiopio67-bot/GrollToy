@@ -1,4 +1,10 @@
 import os
 os.system ("echo GrollToy setup v1.0.0")
-os.system ("sudo apt install wget")
-os.system ("echo GrollToy server version = $GrollToyVersion")
+os.system ("sudo apt install zsh")
+os.system ("sudo apt install inetutils-telnet")
+os.system ("sudo apt install netcat-openbsd")
+os.system ("sudo apt install nmap")
+os.system ("echo GrollToy server version = 1.0.0")
+os.system ("echo Status = complete install")
+os.system ("echo You now changed to tenet shell, press q to exit")
+os.system ("telnet")
